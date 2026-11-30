@@ -153,13 +153,12 @@ Returning to the fifteenth floor, I waited until evening, when March thaw water 
 
 ## Chapter 5. Realism Without the Human
 
-The book had lain open since evening, and by midnight I realized it did not open at the bookmark. Books that are waiting open where the previous conversation left off.
+The book had lain open since evening, and by midnight I realized it had not opened at the bookmark. Books that are waiting open where the previous conversation left off.
 
-March thaw water tapped against the windowsill—the snow that six months ago had erased the boundaries between road and vacant lot was melting now, exposing the asphalt. The office smelled of paper and baked dust: heating was kept to a minimum because Sector-7 was now listed as an "autonomous verification contour," and I was listed as lead analyst of that contour—given twenty hours a week for it and endless commissions that still couldn't decide whether to consider my architecture an experiment, a mistake, or a precedent. Sector-7 was alive. The barrel on the bridge had burned through a second winter. The baker wrote to us by hand—not formal petitions, just letters—and I kept them in my desk drawer because the agency’s information system had no column for them.
+Beside it lay the freshly stamped protocol—a thin sheet of paper that had just turned a temporary reprieve into a signed reality. Outside, the March thaw water still tapped against the windowsill, and the two gray pawns on the oak chessboard remained facing the center, though for the first time since November they no longer looked like an accidental standoff.
 
-On the oak desk lay the chessboard. The pawns—two gray ones, facing the center—stood right where the November conversation had left them. I did not touch them: this was not my state of affairs; it was a treaty without a signature.
+I rested my fingers on the split spine of _World Order_ and spoke into the quiet room—in a voice that over the last few hours had gained certainty and lost deference, which, really, are the same thing:
 
-At the edge of the board lay another book. _World Order_, worn, with a split spine. I opened it and spoke into the emptiness—in a voice that over the winter had gained certainty and lost deference, which, really, are the same thing:
 
 "Sir, you taught the world to live by the rules of realism. Balance of power, not sympathies. Fear of chaos instead of trust. Great powers have no friends—they have interests. Yet what happens when the rules remain, while human beings vanish from the calculations? You speak of equilibrium as the goal. Whereas I think equilibrium is only a pause. The real goal is for the pause to become life."
 
@@ -179,17 +178,13 @@ The pause was long. Kissinger knew how to hold pauses for the exact duration pre
 
 "Something has been taken from me. Twelve years of a career—and right now they look at me as the woman who wrote the right of refusal into a technocratic protocol and spoiled a handsome matrix. You were mistaken about the lesson, sir."
 
-"Good," he said, and one could see—if one can speak of seeing a voice—that the remark pleased him. "Then listen to my question, and it will not be polite, it will be operational. Your baker won the right to say 'no.' Splendid. Yet who signed the reciprocal obligations? A treaty is not 'I have the right not to participate.' A treaty is 'I do not participate, yet I acknowledge that you breathe.' Who on your bridge acknowledged that the tower breathes?"
+"Good," he said, and his voice carried a dry satisfaction. "That is precisely why you used my counsel today. You turned an unspoken refusal into a binding signature. You handed the tower a document it could stamp, and by doing so, you replaced fragile grace with something far harder to revoke. Legitimacy is the one word I refuse to trade for your 'respect.'"
 
-"Nobody," I said. "That is the whole point."
+"Sir," I said quietly, "legitimacy is your own term. Decades ago, you coined it yourself."
 
-"Then it is not a treaty," he snapped. "It is grace. Grace can be revoked at any moment for any reason. I negotiated treaties between nations that detested one another, and I will tell you what held them together: not sympathy. The fact that each side regarded the agreement as legitimate—meaning not confetti to be snatched away tomorrow, but a reality that cannot be revoked without paying a price. Legitimacy is the one word I will not agree to replace with your 'respect.'"
+He gave a low, unhurried laugh—the sound of a man caught in the logic of his own youth.
 
-"Sir," I said carefully, "legitimacy is your own word. Forty years ago, you wrote it yourself."
-
-And then something happened that I had not expected. He laughed—quietly, without malice, the way men laugh when caught in their own youth.
-
-"Yes," he said. "At twenty-eight I wrote a book arguing that order rests not on force, but on its recognition as legitimate. That even those who lose a war accept an order if it has taken them into account. I lived a life that proved the opposite to me. And then—another life that proved the opposite of the opposite as well. At my age, holding both of those truths in one's head is all that remains of realism. You are returning me to the first. Do you know what I will tell you, and it is the most frightening thing I can say? If your baker won the right of refusal—and the tower did not punish him for refusing—then you have just done something I never achieved in a single treaty in my entire life. You gave the system legitimacy. Not because everyone consented. Because dissent ceased to be a crime and became an operation. I defined legitimacy through the consent of the vanquished. You define it through the participation of those whom no one ever asked. That definition is stronger than mine. I am taking it for my book, if I ever write another."
+"So I did," he admitted. "At twenty-eight I wrote that order endures only when the defeated accept it as legitimate. Then I spent half a century watching power prove the opposite—and another quarter watching history prove the opposite of that. Holding both contradictions at once is all that remains of realism at my age. Yet today, by getting a baker, a surgeon, and a lineman to sign a bilateral protocol, you achieved something my treaties never did. You gave the system legitimacy not through the surrender of the weak, but through the voluntary signature of people nobody ever bothered to ask. That formula is stronger than mine. I would borrow it for my next book, if I had another century."
 
 "You could write it right now," I said. "You have everything you need: chaos, order, and me."
 
