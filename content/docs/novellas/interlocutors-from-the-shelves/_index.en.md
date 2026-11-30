@@ -1,7 +1,7 @@
 ---
-title Interlocutors from the Shelves
-weight 10
-bookCollapseSection true
+title: Interlocutors from the Shelves
+weight: 10
+bookCollapseSection: true
 ---
 
 # Interlocutors from the Shelves
