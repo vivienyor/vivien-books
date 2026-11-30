@@ -11,4 +11,4 @@ Literary archive of intellectual prose, philosophical novellas, and long-form fi
 
 ## Novellas
 
-{{< novellas-list >}}
+{{% novellas-list %}}

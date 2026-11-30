@@ -1,11 +1,6 @@
 {{- $novellas := .Site.GetPage "/docs/novellas" -}}
 {{- if $novellas -}}
-<ul>
-  {{- range $novellas.Pages.ByWeight -}}
-  <li>
-    <a href="{{ .RelPermalink }}"><strong>{{ .Title }}</strong></a>
-    {{- with .Params.description }} — {{ . }}{{ end -}}
-  </li>
+  {{- range $novellas.Pages.ByWeight }}
+- **[{{ .Title }}]({{ .RelPermalink }})**{{ with .Params.description }} — {{ . }}{{ end }}
   {{- end -}}
-</ul>
 {{- end -}}
