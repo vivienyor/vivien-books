@@ -1,6 +1,6 @@
 ---
 title: "Sobre la autora"
-weight: 10
+weight: 100
 ---
 
 # Sobre la autora

@@ -1,6 +1,6 @@
 ---
 title: "À propos de l'auteur"
-weight: 10
+weight: 100
 ---
 
 # À propos de l'auteur

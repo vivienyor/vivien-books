@@ -1,6 +1,6 @@
 ---
 title: "About the Author"
-weight: 10
+weight: 100
 ---
 
 # About the Author
