@@ -1,7 +1,7 @@
 ---
 title: Realism without the Human
 weight: 1
-description: "You can win the right to tell the system "no" in a single night—but how do you keep it when spring floods rise and the tower moves to revoke its grace? The second installment of _Interlocutors from the Shelves_: an audit commission, satellite images of a breached buffer zone, and a midnight dialogue with Henry Kissinger on what truly holds world order together."
+description: "You can win the right to tell the system \"no\" in a single night—but how do you keep it when spring floods rise and the tower moves to revoke its grace? The second installment of _Interlocutors from the Shelves_: an audit commission, satellite images of a breached buffer zone, and a midnight dialogue with Henry Kissinger on what truly holds world order together."
 ---
 
 
