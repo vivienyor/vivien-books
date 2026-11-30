@@ -1,11 +1,11 @@
-{{- range .Site.Pages.ByWeight -}}
-  {{- if and .File (in .File.Dir "docs/novellas/") (ne .File.Dir "docs/novellas/") -}}
-    {{- if or (eq .File.Dir "docs/novellas/interlocutors-from-the-shelves/") (not (in .File.Dir "interlocutors-from-the-shelves/")) -}}
-      {{- if or (eq .Kind "section") (eq .Kind "page") -}}
-        {{- if not (and (eq .Kind "page") (in .File.Dir "interlocutors-from-the-shelves/")) }}
-- [{{ .Title }}]({{ .RelPermalink }}){{ with .Params.description }} {{ . }}{{ end }}
-        {{- end -}}
-      {{- end -}}
-    {{- end -}}
+{{- $novellas := .Site.GetPage "/docs/novellas" -}}
+{{- if $novellas -}}
+<ul>
+  {{- range $novellas.Pages.ByWeight -}}
+  <li>
+    <a href="{{ .RelPermalink }}"><strong>{{ .Title }}</strong></a>
+    {{- with .Params.description }} — {{ . }}{{ end -}}
+  </li>
   {{- end -}}
+</ul>
 {{- end -}}
