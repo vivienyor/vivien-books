@@ -14,7 +14,8 @@ weight: 100
       <p style="margin-top: 0;"><strong>Vivien Yor</strong> — experte en géopolitique et en économie mondiale, docteure en économie politique, chercheuse indépendante, écrivaine et essayiste.</p>
       <p>Auteure d'une prose intellectuelle au croisement des mémoires, de la philosophie et de la dystopie (<em>En temps voulu</em>, <em>La Tactilité du silence</em>, etc.). Elle explore dans ses textes la souveraineté intérieure de l'être humain, la nature du temps et la fragilité du sentiment vivant à l'ère des algorithmes.</p>
       <p style="margin-bottom: 0; font-size: 0.9em; opacity: 0.85;">
-        ORCID: <a href="https://orcid.org/0009-0009-7030-8151" target="_blank">0009-0009-7030-8151</a> • 
+        ORCID: <a href="https://orcid.org/0009-0009-7030-8151" target="_blank">0009-0009-7030-8151</a> •
+        <a href="https://sites.google.com/view/vivienyor/" target="_blank">Vivien Yor</a> • 
         <a href="https://proza.ru/avtor/vivieny" target="_blank">Проза.ру</a> • 
         <a href="https://www.royalroad.com/profile/1133383" target="_blank">Royal Road</a> •
         <a href="https://merco6.com/author/vyrealmgmail-com/" target="_blank">Merco6</a>

@@ -14,7 +14,8 @@ weight: 100
       <p style="margin-top: 0;"><strong>Вивьен Йор</strong> — эксперт по геополитике и мировой экономике,  доктор политической экономии и независимый исследователь, писатель, эссеист.</p>
       <p>Автор интеллектуальной прозы на стыке мемуаров, философии и антиутопии («Своим чередом», «Тактильность тишины» и др.). В своих текстах исследует внутренний суверенитет человека, природу времени и хрупкость живого чувства в эпоху алгоритмов.</p>
       <p style="margin-bottom: 0; font-size: 0.9em; opacity: 0.85;">
-        ORCID: <a href="https://orcid.org/0009-0009-7030-8151" target="_blank">0009-0009-7030-8151</a> • 
+        ORCID: <a href="https://orcid.org/0009-0009-7030-8151" target="_blank">0009-0009-7030-8151</a> •
+        <a href="https://sites.google.com/view/vivienyor/" target="_blank">Vivien Yor</a> •
         <a href="https://proza.ru/avtor/vivieny" target="_blank">Проза.ру</a> • 
         <a href="https://www.royalroad.com/profile/1133383" target="_blank">Royal Road</a> •
         <a href="https://merco6.com/author/vyrealmgmail-com/" target="_blank">Merco6</a>
