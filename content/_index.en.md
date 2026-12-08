@@ -24,7 +24,7 @@ Literary archive of intellectual prose, philosophical novellas, and long-form fi
       <p>A warm, humane speculative novel about memory, architecture, and the courage to remain imperfect.</p>
       <p>It no longer rains in future London—the financial City sits beneath a climate dome locked at a perpetual eighteen degrees, where happiness is measured in percentages. Lead Architect Julian Vale helped build that sterile paradise, until he is assigned to clear the last stubborn townhouse standing in the path of redevelopment. Behind its soot-darkened brick live archivist Eleanor and her grandfather Arthur, guarded by creaking floorboards and two centuries of memory. To save their home, Julian commits sabotage and loses everything. Yet when the dome itself fractures overhead, the right to remember, to err, and to belong proves strong enough to crack even the most flawless system.</p>
       <blockquote style="margin: 15px 0; padding-left: 15px; border-left: 3px solid #888; font-style: italic;">“For twenty years they built this city so it would never change. And it changed overnight—through a crack two centimeters wide. All the dome ever needed was a seam. All we ever needed was a door.”</blockquote>
-      <p><a href="/vivien-books/docs/novels/the-seam/"><strong>Read novel →</strong></a></p>
+      <p><a href="/vivien-books/docs/novels/the-seam.en/"><strong>Read novel →</strong></a></p>
     </td>
   </tr>
 </table>
