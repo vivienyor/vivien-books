@@ -9,7 +9,7 @@ weight: 1
 <img src="/vivien-books/images/the-seam.png" alt="Обложка: the-seam" style="max-width: 260px; float: right; margin: 0 0 1.5rem 1.5rem; border-radius: 6px; box-shadow: 0 4px 12px rgba(0,0,0,0.15);" />
 
 
-> «It no longer rains in future London—the financial City sits beneath a climate dome locked at a perpetual eighteen degrees, where happiness is measured in percentages. Lead Architect Julian Vale helped build that sterile paradise, until he is assigned to clear the last stubborn townhouse standing in the path of redevelopment. Behind its soot-darkened brick live archivist Eleanor and her grandfather Arthur, guarded by creaking floorboards and two centuries of memory. To save their home, Julian commits sabotage and loses everything. Yet when the dome itself fractures overhead, the right to remember, to err, and to belong proves strong enough to crack even the most flawless system».
+> It no longer rains in future London—the financial City sits beneath a climate dome locked at a perpetual eighteen degrees, where happiness is measured in percentages. Lead Architect Julian Vale helped build that sterile paradise, until he is assigned to clear the last stubborn townhouse standing in the path of redevelopment. Behind its soot-darkened brick live archivist Eleanor and her grandfather Arthur, guarded by creaking floorboards and two centuries of memory. To save their home, Julian commits sabotage and loses everything. Yet when the dome itself fractures overhead, the right to remember, to err, and to belong proves strong enough to crack even the most flawless system.
 
 ---
 
@@ -1506,7 +1506,7 @@ And over all of it—over queues and digests, houses and glass—night stretched
 
 ---
 
-Chapter 9. Ten Days
+## Chapter 9. Ten Days
 
 They didn't count ten days the way the City counted them.
 
