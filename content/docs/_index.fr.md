@@ -16,7 +16,7 @@ Archives littéraires de prose intellectuelle, nouvelles philosophiques et roman
 <table style="border: none; border-collapse: collapse; width: 100%; background: transparent;">
   <tr style="border: none; background: transparent;">
     <td style="width: 210px; vertical-align: top; border: none; padding: 0 20px 0 0;">
-      <a href="/vivien-books/fr/docs/novels/laube-quon-ne-lance-pas/"><img src="/vivien-books/images/the-seam.png" alt="Cover: The Seam" style="width: 190px; border-radius: 6px; box-shadow: 0 4px 12px rgba(0,0,0,0.15);"></a>
+      <a href="/vivien-books/fr/docs/novels/laube-quon-ne-lance-pas/"><img src="/vivien-books/images/laube-quon-ne-lance-pas.png" alt="Cover: The Seam" style="width: 190px; border-radius: 6px; box-shadow: 0 4px 12px rgba(0,0,0,0.15);"></a>
     </td>
     <td style="vertical-align: top; border: none; padding: 0;">
       <h3 style="margin-top: 0;"><a href="/vivien-books/fr/docs/novels/laube-quon-ne-lance-pas/">L’Aube qu’on ne lance pas</a></h3>
