@@ -19,7 +19,7 @@ Archives littéraires de prose intellectuelle, nouvelles philosophiques et roman
       <a href="/vivien-books/fr/docs/novels/laube-quon-ne-lance-pas/"><img src="/vivien-books/images/the-seam.png" alt="Cover: The Seam" style="width: 190px; border-radius: 6px; box-shadow: 0 4px 12px rgba(0,0,0,0.15);"></a>
     </td>
     <td style="vertical-align: top; border: none; padding: 0;">
-      <h3 style="margin-top: 0;"><a href="/vivien-books/fr/docs/novels/laube-quon-ne-lance-pas/">laube-quon-ne-lance-pas.fr</a></h3>
+      <h3 style="margin-top: 0;"><a href="/vivien-books/fr/docs/novels/laube-quon-ne-lance-pas/">L’Aube qu’on ne lance pas</a></h3>
       <p><em>Roman • 2026</em></p>
       
       <p>Pendant douze ans, Polina a bâti un monde parfait : une interface neuronale qui programme l’humeur à la carte, sait quand vous avez faim et ne pose jamais de questions. Ni chaos, ni droit à l’erreur — uniquement des métriques et un rapport sur la qualité du sommeil. Jusqu’au jour où, dans une liste confidentielle, elle découvre une colonne intitulée « capacité ».
