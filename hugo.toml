@@ -1,4 +1,4 @@
-baseURL = "https://github.io"
+baseURL = "https://vivienyor.github.io/vivien-books/"
 theme = "hugo-book"
 defaultContentLanguage = "ru"
 
